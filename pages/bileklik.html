@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bileklikler</title>
+  <!-- Ana stil dosyası -->
+  <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body class="sayfaArkaPlan">
+
+  <!-- Site başlığı -->
+  <header>
+    <h1>Bileklik Modelleri</h1>
+  </header>
+
+  <!-- Gezinme çubuğu -->
+  <nav>
+    <a href="../index.html">Ana Sayfa</a>
+    <a href="yuzuk.html">Yüzük</a>
+    <a href="kolye.html">Kolye</a>
+    <a href="bileklik.html">Bileklik</a>
+    <a href="sepet.html">Sepet</a>
+    <a href="iletisim.html">İletişim</a>
+  </nav>
+
+  <!-- Ürün listeleme alanı -->
+  <section>
+    <h2>Ürünler</h2>
+
+    <!-- Ürün kartları flexbox ile yan yana -->
+    <div class="urunler">
+
+      <!-- Altın bileklik kartı -->
+      <div class="urun">
+        <img src="../img/altınbileklik.jpeg" alt="Altın Bileklik">
+        <h3>Altın Bileklik</h3>
+        <p>4000 TL</p>
+        <a href="altinbileklik.html"><button class="detayBtn">Detay Gör</button></a>
+        <!-- data-urun ile ürün adı JS'e taşınır -->
+        <button class="sepetBtn" data-urun="Altın Bileklik">Sepete Ekle</button>
+      </div>
+
+      <!-- Gümüş bileklik kartı -->
+      <div class="urun">
+        <img src="../img/gumusbileklik.jpeg" alt="Gümüş Bileklik">
+        <h3>Gümüş Bileklik</h3>
+        <p>1500 TL</p>
+        <a href="gumusbileklik.html"><button class="detayBtn">Detay Gör</button></a>
+        <button class="sepetBtn" data-urun="Gümüş Bileklik">Sepete Ekle</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Alt bilgi -->
+  <footer>
+    <p>© 2026 Takı Dünyası</p>
+  </footer>
+
+  <script src="../scripts/myscript.js"></script>
+
+</body>
+</html>

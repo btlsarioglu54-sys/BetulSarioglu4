@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sepet</title>
+  <!-- Ana stil dosyası -->
+  <link rel="stylesheet" href="../styles/style.css">
+</head>
+<!-- onload="sepetiGoster()" kaldırıldı, JS dosyasından addEventListener ile çalışır -->
+<body class="sayfaArkaPlan">
+
+  <!-- Site başlığı -->
+  <header>
+    <h1>Sepet</h1>
+  </header>
+
+  <!-- Gezinme çubuğu -->
+  <nav>
+    <a href="../index.html">Ana Sayfa</a>
+    <a href="yuzuk.html">Yüzük</a>
+    <a href="kolye.html">Kolye</a>
+    <a href="bileklik.html">Bileklik</a>
+    <a href="sepet.html">Sepet</a>
+    <a href="iletisim.html">İletişim</a>
+  </nav>
+
+  <!-- Sepet içeriği JS tarafından bu alana yazılır -->
+  <section>
+    <h2>Sepetiniz</h2>
+    <p id="sepetYazi">Sepetiniz boş.</p>
+    <!-- Sepeti temizleme butonu -->
+    <button id="temizleBtn">Sepeti Temizle</button>
+  </section>
+
+  <!-- Alt bilgi -->
+  <footer>
+    <p>© 2026 Takı Dünyası</p>
+  </footer>
+
+  <script src="../scripts/myscript.js"></script>
+
+</body>
+</html>

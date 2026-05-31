@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yüzükler</title>
+  <!-- Ana stil dosyası -->
+  <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body class="sayfaArkaPlan">
+
+  <!-- Site başlığı -->
+  <header>
+    <h1>Yüzük Modelleri</h1>
+  </header>
+
+  <!-- Gezinme çubuğu -->
+  <nav>
+    <a href="../index.html">Ana Sayfa</a>
+    <a href="yuzuk.html">Yüzük</a>
+    <a href="kolye.html">Kolye</a>
+    <a href="bileklik.html">Bileklik</a>
+    <a href="sepet.html">Sepet</a>
+    <a href="iletisim.html">İletişim</a>
+  </nav>
+
+  <!-- Ürün listeleme alanı -->
+  <section>
+    <h2>Ürünler</h2>
+
+    <!-- Ürün kartları flexbox ile hizalanır -->
+    <div class="urunler">
+
+      <!-- Altın yüzük kartı -->
+      <div class="urun">
+        <img src="../img/altınyuzuk.jpeg" alt="Altın Yüzük">
+        <h3>Altın Yüzük</h3>
+        <p>2500 TL</p>
+        <a href="altinyuzuk.html"><button class="detayBtn">Detay Gör</button></a>
+        <!-- id ile JS'den tanınır, inline onclick kullanılmaz -->
+        <button class="sepetBtn" data-urun="Altın Yüzük">Sepete Ekle</button>
+      </div>
+
+      <!-- Pırlanta yüzük kartı -->
+      <div class="urun">
+        <img src="../img/pırlantayuzuk.jpeg" alt="Pırlanta Yüzük">
+        <h3>Pırlanta Yüzük</h3>
+        <p>6000 TL</p>
+        <a href="pirlantayuzuk.html"><button class="detayBtn">Detay Gör</button></a>
+        <button class="sepetBtn" data-urun="Pırlanta Yüzük">Sepete Ekle</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Alt bilgi -->
+  <footer>
+    <p>© 2026 Takı Dünyası</p>
+  </footer>
+
+  <script src="../scripts/myscript.js"></script>
+
+</body>
+</html>

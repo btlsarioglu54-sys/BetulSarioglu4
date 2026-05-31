@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim</title>
+  <!-- Ana stil dosyası -->
+  <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body class="sayfaArkaPlan">
+
+  <!-- Site başlığı -->
+  <header>
+    <h1>İletişim</h1>
+  </header>
+
+  <!-- Gezinme çubuğu -->
+  <nav>
+    <a href="../index.html">Ana Sayfa</a>
+    <a href="yuzuk.html">Yüzük</a>
+    <a href="kolye.html">Kolye</a>
+    <a href="bileklik.html">Bileklik</a>
+    <a href="sepet.html">Sepet</a>
+    <a href="iletisim.html">İletişim</a>
+  </nav>
+
+  <!-- İletişim formu -->
+  <section>
+    <!-- for ve id eşleşmesi label-input bağlantısını sağlar -->
+    <form id="iletisimForm">
+      <label for="adSoyad">Ad Soyad</label>
+      <input type="text" id="adSoyad" name="adSoyad">
+
+      <label for="eposta">E-posta</label>
+      <input type="email" id="eposta" name="eposta">
+
+      <label for="mesaj">Mesaj</label>
+      <textarea id="mesaj" name="mesaj"></textarea>
+
+      <!-- submit butonu JS ile dinlenir -->
+      <button type="submit" id="gonderBtn">Gönder</button>
+    </form>
+
+    <!-- Form gönderim mesajı JS tarafından gösterilir -->
+    <p id="formMesaj"></p>
+  </section>
+
+  <!-- Alt bilgi -->
+  <footer>
+    <p>© 2026 Takı Dünyası</p>
+  </footer>
+
+  <!-- Script eklendi (önceki versiyonda eksikti) -->
+  <script src="../scripts/myscript.js"></script>
+
+</body>
+</html>
